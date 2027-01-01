@@ -237,14 +237,15 @@ figure.highlight pre {
   color: #e8ebe9;
   margin: 0 auto;
   max-width: 40rem;
-  padding-bottom: 1.5rem;
-  padding-top: 1.5rem;
+  padding: 1.5rem 0;
 }
 div.highlight pre code,
 figure.highlight pre code {
+  background: linear-gradient(to right, var(--code-bg) 50%, transparent) 0 0 / 3rem 100% no-repeat local, linear-gradient(to left, var(--code-bg) 50%, transparent) 100% 0 / 3rem 100% no-repeat local, radial-gradient(farthest-side at 0 50%, rgba(232, 235, 233, 0.35), transparent) 0 50% / 1rem calc(100% - 4px) no-repeat scroll, radial-gradient(farthest-side at 100% 50%, rgba(232, 235, 233, 0.35), transparent) 100% 50% / 1rem calc(100% - 4px) no-repeat scroll;
   display: block;
   font-size: 0.95rem;
   overflow-x: auto;
+  padding: 0 1.5rem;
   white-space: pre;
 }
 div.highlight pre .k,
@@ -277,10 +278,51 @@ div.highlight pre .nt,
 figure.highlight pre .nt {
   color: #ff7a70;
 }
-.language-markdown.highlighter-rouge .highlight pre code {
+.language-markdown.highlighter-rouge .highlight pre code,
+.highlight pre code.language-markdown {
+  background: none;
+  overflow-wrap: anywhere;
   white-space: pre-wrap;
-  word-wrap: break-word;
-  word-break: break-word;
+}
+.language-text.highlighter-rouge .highlight pre code,
+.highlight pre code.language-text {
+  background: none;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.language-plaintext.highlighter-rouge .highlight pre code,
+.highlight pre code.language-plaintext {
+  background: none;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.language-bash.highlighter-rouge .highlight pre code,
+.highlight pre code.language-bash {
+  background: none;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  text-indent: 2ch hanging each-line;
+}
+.language-shell.highlighter-rouge .highlight pre code,
+.highlight pre code.language-shell {
+  background: none;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  text-indent: 2ch hanging each-line;
+}
+.language-sh.highlighter-rouge .highlight pre code,
+.highlight pre code.language-sh {
+  background: none;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  text-indent: 2ch hanging each-line;
+}
+.language-console.highlighter-rouge .highlight pre code,
+.highlight pre code.language-console {
+  background: none;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  text-indent: 2ch hanging each-line;
 }
 /** Styles for the site footer */
 footer.site-footer {
